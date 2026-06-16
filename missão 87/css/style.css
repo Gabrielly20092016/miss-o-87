@@ -1,0 +1,70 @@
+.texto-importante {
+    color: red;
+    font-weight: bold;
+}
+
+.botao {
+    background-color: rgb(34, 207, 230);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+
+
+}
+
+.grande {
+    font-size: 18px;
+    border: 15px 30px;
+    background-color: rgb(31, 184, 43);
+
+}
+
+.grande:hover {
+    background-color: rgb(212, 22, 22)
+}
+
+.pequeno {
+    font-size: 12px;
+    padding: 5px 10px;
+    background-color: red;
+}
+
+.pequeno:hover {
+    background-color: rgb(90, 255, 13);
+}
+
+.ativo {
+    border: 2px solid black;
+}
+
+#menu-principal {
+    background-color: rgb(126, 150, 230);
+    padding: 10px;
+}
+
+.container {
+    background-color: gold;
+    padding: 1x;
+}
+
+.centro {
+    margin-left: auto;
+    margin-right: auto;
+    width: 150px;
+    height: 20px;
+    text-align: center;
+    background-color: darkorange;
+}
+
+
+.centro2 {
+    display: grid;
+    place-items: center;
+    height: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    background-color: lightblue;
+
+}
